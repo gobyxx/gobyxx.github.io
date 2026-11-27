@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Job search analytics</title>
 <style>
-  /* Public analytics for the job tracker. Reads analytics.json only (built by agent_tools.py analytics).
+  /* Public analytics for the job tracker. Reads analytics.json only (built by tools.py analytics).
      Outcome colors are the first three slots of the validated categorical palette (dataviz reference),
      on its reference chart surfaces. */
   :root {
@@ -130,11 +130,6 @@
     </section>
   </div>
 
-  <section class="card" aria-labelledby="runs-h">
-    <div class="card-head"><h2 id="runs-h">Daily runs</h2><span class="count">Jobs the agent found, picked, prepared and sent each day</span></div>
-    <div class="scroll" id="runs"></div>
-  </section>
-
   <section class="card" aria-labelledby="apps-h">
     <div class="card-head">
       <h2 id="apps-h">All applications</h2>
@@ -158,7 +153,7 @@
     wait: { label: 'Waiting for a reply', color: 'var(--s-wait)', sent: true },
     rej:  { label: 'Rejected',            color: 'var(--s-rej)',  sent: true },
     pos:  { label: 'Positive reply',      color: 'var(--s-pos)',  sent: true },
-    prep: { label: 'Being prepared',      color: 'var(--s-prep)', sent: false },
+    prep: { label: 'Draft, not sent yet', color: 'var(--s-prep)', sent: false },
     off:  { label: 'Not sent',            color: 'var(--s-prep)', sent: false },
   };
   const SENT = ['wait', 'rej', 'pos'];
@@ -183,7 +178,7 @@
       if (!res.ok) throw new Error(res.status);
       data = await res.json();
     } catch {
-      document.querySelector('.wrap').insertAdjacentHTML('beforeend', '<p class="card empty">analytics.json could not be loaded. Run <code>python agent_tools.py analytics</code>.</p>');
+      document.querySelector('.wrap').insertAdjacentHTML('beforeend', '<p class="card empty">analytics.json could not be loaded. Run <code>python tools.py analytics</code>.</p>');
       return;
     }
     apps = (data.applications || []).map((a) => ({ ...a, bucket: bucketOf(a.status), when: a.submitted || a.date }));
@@ -192,7 +187,6 @@
     legend();
     weekly();
     bySite();
-    runs(data.runs || []);
     filters();
     table();
     let t;
@@ -209,7 +203,7 @@
       [n('rej'), 'Rejected', 'var(--s-rej)'],
       [n('pos'), 'Positive replies', 'var(--s-pos)'],
       [sent ? `${Math.round((replies / sent) * 100)}%` : '–', 'Response rate', null],
-      [n('prep'), 'Being prepared', null],
+      [n('prep'), 'Drafts, not sent yet', null],
     ];
     $('#kpis').innerHTML = tiles.map(([v, l, c]) => `<div class="kpi"><span class="n">${esc(v)}</span><span class="l">${c ? `<i class="d" style="background:${c}"></i>` : ''}${esc(l)}</span></div>`).join('');
   }
@@ -309,16 +303,6 @@
       });
       h.addEventListener('mouseleave', () => { tip.hidden = true; });
     });
-  }
-
-  function runs(list) {
-    const el = $('#runs');
-    if (!list.length) { el.innerHTML = '<p class="empty">No agent runs yet. Each daily run shows up here.</p>'; return; }
-    const rows = [...list].sort((a, b) => String(b.date).localeCompare(String(a.date))).map((r) => `<tr>
-      <td class="date">${esc(r.date ? fmtDay(day(r.date), { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : '')}</td>
-      <td>${esc((r.sites || []).join(', '))}</td>
-      <td class="num">${r.found}</td><td class="num">${r.picked}</td><td class="num">${r.prepared}</td><td class="num">${r.sent}</td><td class="num">${r.skipped}</td></tr>`).join('');
-    el.innerHTML = `<table><thead><tr><th>Date</th><th>Sites</th><th class="num">Found</th><th class="num">Picked</th><th class="num">Prepared</th><th class="num">Sent</th><th class="num">Skipped</th></tr></thead><tbody>${rows}</tbody></table>`;
   }
 
   function filters() {
