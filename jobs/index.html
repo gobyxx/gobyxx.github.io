@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Job search analytics</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='17.5 25 155 155'%3E%3Cg fill='%2310B981'%3E%3Cpolygon points='85,30 145,30 145,60 85,60'/%3E%3Cpolygon points='115,72 145,72 145,124 115,94'/%3E%3Cpolygon points='115,108 145,138 105,175 45,175 45,125 75,125 75,145 98,145 115,130'/%3E%3C/g%3E%3C/svg%3E">
 <style>
-  /* Public analytics for the job tracker. Reads analytics.json only (built by tools.py analytics).
+  /* Public analytics for Jonder. Reads analytics.json only (built by tools.py analytics).
      Outcome colors are the first three slots of the validated categorical palette (dataviz reference),
      on its reference chart surfaces. */
   :root {
@@ -49,7 +50,8 @@
     padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   }
   header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 20px; }
-  h1 { margin: 0; font-size: 24px; letter-spacing: -.015em; }
+  h1 { margin: 0; font-size: 24px; letter-spacing: -.015em; display: flex; align-items: center; gap: 10px; }
+  h1 .logo { width: 30px; height: 30px; flex: none; }
   h2 { margin: 0; font-size: 15px; }
   .sub { color: var(--text-2); font-size: 13px; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); padding: 18px 20px; min-width: 0; }
@@ -110,7 +112,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>Job search analytics</h1>
+    <h1><svg class="logo" viewBox="17.5 25 155 155" aria-hidden="true"><g fill="#10B981"><polygon points="85,30 145,30 145,60 85,60"/><polygon points="115,72 145,72 145,124 115,94"/><polygon points="115,108 145,138 105,175 45,175 45,125 75,125 75,145 98,145 115,130"/></g></svg>Job search analytics</h1>
     <span class="sub" id="updated"></span>
   </header>
 
@@ -275,9 +277,9 @@
     const max = Math.max(...list.map((r) => r[1]));
     let s = '';
     list.forEach(([site, n], i) => {
-      const yy = i * row + 6, w = Math.max(2, (n / max) * iw);
+      const yy = i * row + 6, w = Math.max(2, (n / max) * iw), r = Math.min(4, w / 2);
       s += `<text x="${labelW - 10}" y="${yy + 13}" text-anchor="end">${esc(site)}</text>`;
-      s += `<path d="M${labelW},${yy} H${labelW + w - 4} Q${labelW + w},${yy} ${labelW + w},${yy + 4} V${yy + 14} Q${labelW + w},${yy + 18} ${labelW + w - 4},${yy + 18} H${labelW} Z" fill="var(--s-wait)"/>`;
+      s += `<path d="M${labelW},${yy} H${labelW + w - r} Q${labelW + w},${yy} ${labelW + w},${yy + r} V${yy + 18 - r} Q${labelW + w},${yy + 18} ${labelW + w - r},${yy + 18} H${labelW} Z" fill="var(--s-wait)"/>`;
       s += `<text class="val" x="${labelW + w + 6}" y="${yy + 13}">${n}</text>`;
       s += `<rect class="hit" data-i="${i}" x="0" y="${yy - 5}" width="${W}" height="${row}"/>`;
     });
@@ -315,7 +317,7 @@
   function table() {
     const q = $('#q').value.trim().toLowerCase(), f = $('#f').value;
     const rows = apps
-      .filter((a) => (f === 'all' || a.bucket === f) && (!q || `${a.company} ${a.title} ${a.location} ${a.site}`.toLowerCase().includes(q)))
+      .filter((a) => (f === 'all' || a.bucket === f) && (!q || `${a.company} ${a.title} ${a.location} ${a.site} ${a.status}`.toLowerCase().includes(q)))
       .sort((a, b) => String(b.when).localeCompare(String(a.when)));
     $('#appsCount').textContent = `${rows.length} of ${apps.length} applications`;
     if (!rows.length) { $('#apps').innerHTML = '<p class="empty">Nothing matches.</p>'; return; }
