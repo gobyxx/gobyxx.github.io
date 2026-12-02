@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:00:17+01:00",
+ "generated": "2026-12-02T12:00:20+01:00",
  "applications": [
   {
    "date": "2026-10-07",
@@ -794,136 +794,147 @@
    "link": "https://www.linkedin.com/jobs/view/4472226388"
   },
   {
-   "date": "2026-11-29",
-   "submitted": null,
-   "company": "University of Twente",
-   "title": "PhD position: High-voltage power conversion for electric-propulsion spacecraft",
-   "role": "PhD Candidate Power Electronics",
-   "location": "Enschede, Overijssel, Netherlands",
-   "site": "LinkedIn",
-   "status": "Skipped",
-   "link": "https://www.linkedin.com/jobs/view/4490489204"
-  },
-  {
    "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "ProMinent",
    "title": "Entwicklungsingenieur Elektronik (m/w/d) Regler",
    "role": "Hardware Engineer",
    "location": "Heidelberg, Baden-Württemberg",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4435853385"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "Stemmann-Technik",
    "title": "Electrical Engineer für Daten- und Signalübertragung / Data and Signal Transfer Technologie (m/w/d)",
    "role": "Electrical Engineer",
    "location": "Schüttorf, Lower Saxony",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4453678681"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "Canon EMEA",
    "title": "Field Service Engineer (m/w/d) - PVD Halbleitermaschinen",
    "role": "Field Service Engineer",
    "location": "Dresden (field service at customers across Europe)",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4434479294"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
-   "company": "Axle Energy",
-   "title": "International Expansion - Netherlands",
-   "role": "Business Development Manager",
-   "location": "Amsterdam (based in the Netherlands, about one week per month at the London office)",
-   "site": "LinkedIn",
-   "status": "Draft",
-   "link": "https://www.linkedin.com/jobs/view/4496048585"
-  },
-  {
-   "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "coera",
    "title": "Embedded Systems Engineer - Hardware & Firmware",
    "role": "Embedded Systems Engineer",
    "location": "Berlin (on-site)",
    "site": "Indeed",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://de.indeed.com/viewjob?jk=d3a2ebb3b7284e9e"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "Openchip & Software Technologies",
    "title": "Platform Hardware Engineer – Data Center Accelerator Platforms",
    "role": "Hardware Engineer",
    "location": "Karlsruhe (hybrid)",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4495989439"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
-   "company": "Rohde & Schwarz",
-   "title": "Analoger Hardware Entwickler optische Messtechnik (m/w/d)",
-   "role": "Hardware Engineer",
-   "location": "München",
-   "site": "Indeed",
-   "status": "Draft",
-   "link": "https://de.indeed.com/viewjob?jk=0d703a5b1c24a886"
-  },
-  {
-   "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "microTECH Global",
    "title": "Field Application Engineer (Automotive)",
    "role": "Field Applications Engineer",
    "location": "Home office, Munich or Stuttgart area (Germany); regular travel across Southern Germany",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4496355026"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
-   "company": "Xsight Labs",
-   "title": "Field Application Engineer",
-   "role": "Field Applications Engineer",
-   "location": "Germany: Heilbronn, Frankfurt or Stuttgart (home office based, regular travel to the customer site in Heilbronn and other locations in Europe)",
-   "site": "LinkedIn",
-   "status": "Draft",
-   "link": "https://www.linkedin.com/jobs/view/4496351880"
-  },
-  {
-   "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "IBA",
    "title": "Elektronik-Entwicklungsingenieur / Electronics Development Engineer",
    "role": "Hardware Engineer",
    "location": "Schwarzenbruck near Nürnberg, Bavaria (mobile work possible)",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4496201136"
   },
   {
    "date": "2026-11-30",
-   "submitted": null,
+   "submitted": "2026-12-01",
    "company": "nVent",
    "title": "Elektrotechniker (m/w/d)",
    "role": "Test Engineer",
    "location": "Straubenhardt, Baden-Württemberg",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4436498687"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": "2026-12-02",
+   "company": "Fraunhofer IISB",
+   "title": "Werkstudent - Test und Zuverlässigkeit von Leistungselektronik (all genders)",
+   "role": "Working Student Power Electronics Engineer",
+   "location": "Erlangen",
+   "site": "LinkedIn",
+   "status": "Applied",
+   "link": "https://www.linkedin.com/jobs/view/4487911798"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": "2026-12-02",
+   "company": "Diehl Defence",
+   "title": "Werkstudent/Praktikant (m/w/d) Digitalisierung – Softwareauswahl & -evaluierung",
+   "role": "Working Student Digitalization",
+   "location": "Röthenbach an der Pegnitz or Überlingen (on site)",
+   "site": "LinkedIn",
+   "status": "Applied",
+   "link": "https://www.linkedin.com/jobs/view/4495078937"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": "2026-12-02",
+   "company": "Apple",
+   "title": "Internship - Cellular RF Transmitter Systems Engineering",
+   "role": "Internship RF Systems Engineer",
+   "location": "Munich, Bavaria, Germany",
+   "site": "LinkedIn",
+   "status": "Applied",
+   "link": "https://www.linkedin.com/jobs/view/4496277741"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": "2026-12-02",
+   "company": "Fraunhofer IIS",
+   "title": "Werkstudent*in Systemtests & Testautomatisierung in der Gruppe Medizinische Sensorsysteme (all genders)",
+   "role": "Working Student Test Engineer",
+   "location": "Erlangen, Bavaria, Germany (mainly on site)",
+   "site": "LinkedIn",
+   "status": "Applied",
+   "link": "https://www.linkedin.com/jobs/view/4494874802"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": null,
+   "company": "Diehl Defence",
+   "title": "Praktikant (m/w/d) Industrial Ingineering",
+   "role": "Internship Industrial Engineer",
+   "location": "Röthenbach an der Pegnitz (on site)",
+   "site": "LinkedIn",
+   "status": "Draft",
+   "link": "https://www.linkedin.com/jobs/view/4495304988"
   }
  ]
 }
