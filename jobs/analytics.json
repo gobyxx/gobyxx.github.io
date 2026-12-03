@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:00:20+01:00",
+ "generated": "2026-12-03T12:00:07+01:00",
  "applications": [
   {
    "date": "2026-10-07",
@@ -185,7 +185,7 @@
    "role": "PCB Layout Designer",
    "location": "Munich metropolitan region (development at the Munich headquarters; the LinkedIn header says Nürnberg)",
    "site": "LinkedIn",
-   "status": "Applied",
+   "status": "Rejected",
    "link": "https://www.linkedin.com/jobs/view/4484935476/"
   },
   {
@@ -207,7 +207,7 @@
    "role": "System Engineer",
    "location": "Munich, Germany",
    "site": "Company site",
-   "status": "Applied",
+   "status": "Rejected",
    "link": "https://helsing.ai/jobs/4839745101?gh_jid=4839745101&gh_src=x0acsh02teu"
   },
   {
@@ -927,14 +927,58 @@
   },
   {
    "date": "2026-12-02",
-   "submitted": null,
+   "submitted": "2026-12-02",
    "company": "Diehl Defence",
    "title": "Praktikant (m/w/d) Industrial Ingineering",
    "role": "Internship Industrial Engineer",
    "location": "Röthenbach an der Pegnitz (on site)",
    "site": "LinkedIn",
-   "status": "Draft",
+   "status": "Applied",
    "link": "https://www.linkedin.com/jobs/view/4495304988"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": "2026-12-03",
+   "company": "Monolithic Power Systems",
+   "title": "Functional Safety Intern",
+   "role": "Internship Functional Safety Engineer",
+   "location": "Munich, Bavaria, Germany",
+   "site": "LinkedIn",
+   "status": "Applied",
+   "link": "https://www.linkedin.com/jobs/view/4480969844"
+  },
+  {
+   "date": "2026-12-02",
+   "submitted": null,
+   "company": "Rohde & Schwarz",
+   "title": "Working Student for the development of software tests in the area of SigInt simulation (m/f/d)",
+   "role": "Working Student Software Test Engineer",
+   "location": "Munich, Bavaria, Germany",
+   "site": "LinkedIn",
+   "status": "Skipped",
+   "link": "https://www.linkedin.com/jobs/view/4494835900"
+  },
+  {
+   "date": "2026-12-03",
+   "submitted": "2026-12-03",
+   "company": "Scherer Staffing",
+   "title": "Entwicklungsingenieur Leistungselektronik (m/w/d)",
+   "role": "Power Electronics Engineer",
+   "location": "Erlangen, Bavaria",
+   "site": "LinkedIn",
+   "status": "Interview",
+   "link": "https://www.linkedin.com/jobs/view/4495181702"
+  },
+  {
+   "date": "2026-12-03",
+   "submitted": null,
+   "company": "LIfBi",
+   "title": "Studentische Hilfskraft (w/m/d) im Arbeitsbereich „Surveytechnologie“ im Zentrum für Studienmanagement",
+   "role": "Student Assistant Survey Technology",
+   "location": "Bamberg, Wilhelmsplatz 3 (mobile work possible to a small extent)",
+   "site": "LinkedIn",
+   "status": "Draft",
+   "link": "https://www.linkedin.com/jobs/view/4495169444"
   }
  ]
 }
